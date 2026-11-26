@@ -5,8 +5,6 @@ build/
 dist/
 *.tsbuildinfo
 # every env file except the example (.env.production is what Amplify's build writes)
-.env
-.env.*
 !.env.example
 .DS_Store
 npm-debug.log*
@@ -17,3 +15,4 @@ npm-debug.log*
 # local tooling and test output
 .claude/
 previews/
+config.bat
